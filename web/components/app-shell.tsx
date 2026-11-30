@@ -637,6 +637,16 @@ export function AppShell() {
               <span className="shrink-0 font-medium text-tint group-open:hidden">About</span>
             </summary>
             <p className="max-w-[65ch] text-pretty pb-2 text-label-3">{SAFETY_FOOTNOTE}</p>
+            <div className="flex items-center gap-3 border-t border-separator py-3">
+              <Logo size={30} />
+              <p className="text-footnote text-label-2">
+                Best Overall at HackJam &rsquo;26. Free and open source (MIT):{" "}
+                <a href="https://github.com/Harshxth/Fludd" target="_blank" rel="noreferrer" className="font-medium text-tint">
+                  code on GitHub
+                </a>
+                .
+              </p>
+            </div>
           </details>
         </div>
       </Sheet>
